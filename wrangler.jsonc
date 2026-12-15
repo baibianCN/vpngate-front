@@ -1,5 +1,1 @@
-{
-  "name": "vpngate-front",
-  "main": "src/index.js",
-  "compatibility_date": "2025-09-01"
-}
+{"name": "vpngate-front","main": "src/index.js","compatibility_date": "2025-09-01"}
